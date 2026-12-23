@@ -1,7 +1,7 @@
 {
-  "ultima_version": "1.0.2",
-  "url_descarga": "https://github.com/esumalave3-cmyk/sistema-ventas-updates/releases/download/V1.0.2/Sistema_Comercial_v1.0.2_Setup.exe",
-  "notas_cambio": "• Sistema de actualizaciones automaticas\n• Unificacion de colores en modulos de configuracion\n• Mejoras visuales en Tasas de Cambio",
+  "ultima_version": "1.0.3",
+  "url_descarga": "https://github.com/esumalave3-cmyk/sistema-ventas-updates/releases/download/v1.0.3/Sistema_Comercial_v1.0.3_Setup.exe",
+  "notas_cambio": "• Tour interactivo en el Dashboard\n• Lectura dinámica de versión en Información del Sistema\n• Interfaz de producción limpia (sin botones de desarrollo)\n• Mejoras de estabilidad y colores unificados",
   "forzar_actualizacion": false,
-  "fecha_publicacion": "2026-11-25"
+  "fecha_publicacion": "2026-12-22"
 }
